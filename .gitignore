@@ -1,0 +1,4 @@
+swanlog/
+logs/
+runs/*.dta
+*.dta

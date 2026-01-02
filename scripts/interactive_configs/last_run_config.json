@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-01-02 02:34:44",
+  "tasks": [
+    "sweep-into-v3",
+    "drawer-open-v3",
+    "door-open-v3",
+    "button-press-topdown-v3"
+  ],
+  "clip_modes": [
+    "clip",
+    "soft_clip_alpha-0",
+    "sapo_soft_clip"
+  ],
+  "config_combinations": [
+    "baseline|baseline|none|1.0|0.0|1.0|1.0|-1.0|-1.0|0|0.0|residual|advantage|scalar",
+    "part3_basic|part3_only|state_softmax|0.5|0.0|1.0|1.0|-1.0|-1.0|0|0.0|residual|advantage|scalar",
+    "part4_basic|part4_only|none|1.0|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|advantage|scalar",
+    "combined|part3_part4|state_softmax|0.5|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|advantage|scalar",
+    "part3_late|part3_late_start|state_softmax|0.5|0.2|1.0|1.0|-1.0|-1.0|0|0.0|residual|advantage|scalar",
+    "part3_alpha|part3_alpha|state_softmax|0.5|0.0|0.2|1.0|-1.0|-1.0|0|0.0|residual|advantage|scalar",
+    "part3_lr|part3_lr|state_softmax|0.5|0.0|1.0|0.1|-1.0|-1.0|0|0.0|residual|advantage|scalar",
+    "part3_wmax|part3_wmax|state_softmax|0.5|0.0|1.0|1.0|-1.0|2.0|0|0.0|residual|advantage|scalar",
+    "part3_alpha_wmax|part3_alpha_wmax|state_softmax|0.5|0.0|0.2|1.0|-1.0|2.0|0|0.0|residual|advantage|scalar",
+    "part3_late_alpha|part3_late_alpha|state_softmax|0.5|0.2|0.2|1.0|-1.0|-1.0|0|0.0|residual|advantage|scalar",
+    "part3_alpha_lr|part3_alpha_lr|state_softmax|0.5|0.0|0.2|0.1|-1.0|-1.0|0|0.0|residual|advantage|scalar",
+    "part3_conservative|part3_conservative|state_softmax|0.5|0.2|0.2|0.1|0.5|2.0|0|0.0|residual|advantage|scalar",
+    "combined_late|part3_part4_late|state_softmax|0.5|0.2|1.0|1.0|-1.0|-1.0|1|0.1|residual|advantage|scalar",
+    "combined_alpha|part3_part4_alpha|state_softmax|0.5|0.0|0.2|1.0|-1.0|2.0|1|0.1|residual|advantage|scalar",
+    "combined_conservative|part3_part4_conservative|state_softmax|0.5|0.2|0.2|0.1|0.5|2.0|1|0.1|residual|advantage|scalar",
+    "part4_routeB|part4_routeB|none|1.0|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|advantage|vector",
+    "part4_routeC|part4_routeC|none|1.0|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|pg_grad|scalar",
+    "part4_routeABC|part4_routeABC|none|1.0|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|pg_grad|vector",
+    "combined_routeB|part3_part4_routeB|state_softmax|0.5|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|advantage|vector",
+    "combined_routeC|part3_part4_routeC|state_softmax|0.5|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|pg_grad|scalar",
+    "combined_routeABC|part3_part4_routeABC|state_softmax|0.5|0.0|1.0|1.0|-1.0|-1.0|1|0.1|residual|pg_grad|vector"
+  ],
+  "seed": 42,
+  "train_iters": 100000,
+  "num_trainer_gpus": 1,
+  "num_rollout_workers": 16,
+  "num_eval_workers": 32,
+  "train_batch_size": 512,
+  "max_parallel_jobs": 8,
+  "gpu_configs": "0,1",
+  "startup_delay": 90
+}
